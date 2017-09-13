@@ -1,6 +1,6 @@
 This getting started guide is intended for hardware designers looking to create SDAccel applications on AWS F1 leveraging new or existing RTL code.
 
-### 1. Setup and testing your environment on AWS F1
+## 1. Setup and test your environment on AWS F1
 This step will show you how to:
 - Start an AWS F1 instance
 - Download SDAccel examples from Github
@@ -15,7 +15,7 @@ You will need the following:
 
 <br>
 
-### 2. Run your first SDAccel program on AWS F1
+## 2. Run your first SDAccel program on AWS F1
 This step will show you how to:
 - Package an existing RTL design as an SDAccel acceleration kernel
 - Compile, execute and profile a simple example accelerated with the RTL kernel
@@ -35,7 +35,7 @@ This step will take you through an introductory online training course covering:
 
 <br>
 
-### 4. Practice and Experiment
+## 4. Practice and experiment
 This step will show you how to:
 - Run additional labs and examples on F1
 - Learn more about SDAccel
@@ -45,7 +45,7 @@ This step will show you how to:
 
 <br>
 
-### 5. Install and run SDAccel on your own machine
+## 5. Install and run SDAccel on your own machine
 The AWS F1 instances loaded with the FPGA developer AMI provide all the necessary tools to develop, compile, execute and debug your application in the Amazon cloud. Optionally, it is also possible to develop and compile your application on your own machine and upload it to AWS for execution and debug in the cloud.
 
 This optional step will show you how to:
