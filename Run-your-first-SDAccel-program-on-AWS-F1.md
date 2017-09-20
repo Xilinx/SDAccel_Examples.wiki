@@ -11,6 +11,35 @@ The following steps will be covered:
 ## Note
 This tutorial doesn't presently use the SDAccel **RTL Kernel Wizard**. The SDAccel RTL Kernel Wizard is a new feature which assists users through the process of packaging RTL designs as SDAccel kernels. The RTL Kernel Wizard generates the required XML file, an example project design and a set of scripts to build that example design into an XO file. For more details on how to use the RTL Kernel Wizard, you can watch this [online video](https://www.youtube.com/watch?v=IZQ1A2lPXZk)
 
+## Example overview
+This example is a simple vector-add design. The host application writes two vectors A and B of arbitrary length to the FPGA kernel which in turn sums the two vectors together to produce an output vector C. The host application then reads back the result.
+
+### Overview of the hardware kernel
+The kernel has an AXI memory mapped master interface and an AXI lite slave interface: 
+- The AXI master interface is used to read the values of A and B from global memory and write back the values of C
+- The AXI lite slave interface is used to pass paramaters and control the kernel as follows: 
+   - Offset 0x00: Control and status register
+   - Offset 0x10: Base address of vector A in global memory 
+   - Offset 0x1C: Base address of vector B in global memory 
+   - Offset 0x28: Base address of vector C in global memory 
+   - Offset 0x34: Length of the vectors 
+
+The kernel starts executing when bit 0 of the control register is set to 1. The AXI master issues bursts requests to read values of A and B from global memory and streams them into two FIFOs, one for the values of A, one for the values of B. The adder module reads from both FIFOs, sums the values to compute C[i] = A[i] + B[i] and writes the result into an output FIFO. This FIFO is read by the AXI master to burst the results of the vector-add back into global memory. When the entire vectors have been processed, the kernel asserts bit 1 of the control register to indicate it is done.
+
+
+### Overview of the host application
+The host.cpp file provides a very simple application to exercise the vector-add kernel. All FPGA-side operations are triggered using standard OpenCL API calls:
+- Buffers are created in the FPGA using ```cl::Buffer```
+- Data is copy to and from the FPGA using ```<command_queue>.enqueueMigrateMemObjects```
+- Kernel arguments (length of the vectors, base addresses of A, B, C) are passed using ```<kernel>.setArg```
+- Kernel is executed using ```<command_queue>.enqueueTask```
+
+Of note, the FPGA device is initialized using the ```xcl::find_binary_file``` and ```xcl::import_binary_file``` utility functions. The ```xcl::find_binary_file``` function makes it very easy to find the desired FPGA binary file. The function looks in 4 predefined directories for a binary file matching one of the following names:
+* \<name>.\<target>.\<device>.(aws)xclbin
+* \<name>.\<target>.\<device_versionless>.(aws)xclbin
+* binary_container_1.(aws)xclbin
+* \<name>.(aws)xclbin
+
 ## Preparing to run the tutorial
 - Execute the following commands to clone the Github repository and configure the SDAccel environment:   
 
@@ -153,15 +182,14 @@ On the left side of the SDAccel GUI you will see the **Project Explorer** pane.
 ![](assets/img6.jpg)
 
 ### Specifying the binary container for the kernel executable
+Now that the files have been imported, we must instruct SDAccel to add a binary container, in other words an output file where the FPGA design will be compiled to.
+
 In the center of the SDAccel GUI you will see the SDx Project Settings. 
 - Click **Add Binary Container** the icon as shown below
 
 ![](assets/img7.jpg)
 
-- In the top menu, select **Run**->**Run Configuration**
-- Select the **Arguments** tab and check the **Automatically add binary container(s) to arguments** box
-
-![](assets/img8.jpg)
+The default name for the binary container is ```binary_container_1```. Since the host application uses the xcl::find_binary_file utility function, it will automatically find the container by searching for a file with the default name.
 
 The project creation and setup is now complete.
 		   
@@ -216,11 +244,6 @@ In order to execute the application on F1, an Amazon FPGA Image (AFI) must first
 
 The above step generates an *.awsxclbin file and an *_afi_id.txt file containing the ID of your AFI. The AFI ID can be used to check the status of the AFI generation process.  
 
-- Rename the .awsxclbin to original .xclbin file.  
-```
-  $ mv binary_container.awsxclbin binary_container.xclbin
-``` 
-
 - Note your AFI ID
 ```
   $ cat <timestamp>_afi_id.txt 
@@ -248,12 +271,21 @@ Once the AFI is **Available**, you can execute the application on the F1 instanc
   # ./TEST_RTL_KERNEL.exe 
   Device/Slot[0] (/dev/xdma0, 0:0:1d.0)
   xclProbe found 1 FPGA slots with XDMA driver running
-  INFO: Importing ./binary_container.xclbin
-  INFO: Loaded file
-  INFO: Created Binary
-  INFO: Built Program
-  All Device results match CPU results! 
-  TEST PASSED.
+  platform Name: Xilinx
+  Vendor Name : Xilinx
+  Found Platform
+  XCLBIN File Name: vadd
+  INFO: Importing ./binary_container_1.awsxclbin
+  Loading: './binary_container_1.awsxclbin'
+  TEST PASSED
 ```	
+
+Behind these deceptively simple log messages, a lot just happened. The application:
+- Detected the FPGA platform
+- Loaded the ```binary_container_1.awsxclbin``` container
+- Retrieved the AFI id from the container and requested that the corresponding AFI be downloaded in the FPGA
+- Created buffers in the FPGA and transferred two vectors A and B
+- Triggered the FPGA kernel to sum the two vectors A and B
+- Read the results back and checked them for correctness
 
 Congratulations, you have completed your first SDAccel program on F1 using RTL kernels.
