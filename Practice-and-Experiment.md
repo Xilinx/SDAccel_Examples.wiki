@@ -25,6 +25,11 @@ This example implements a high performance matrix multiplication of two input ma
 
 <br>
 
+## Get support and troubleshoot issues
+The [AWS F1 SDAccel Development forum](https://forums.aws.amazon.com/forum.jspa?forumID=243) is the place to look for answers, share knowledge and get support. Make sure to subscribe to the forum by clicking the "Watch Forum" link in the "Available Actions" section.
+
+<br>
+
 ## Learn more about SDAccel
 #### SDAccel QuickTake Video Tutorials
 [Fundamental Concepts of Application Host Code](https://www.xilinx.com/video/hardware/concepts-of-application-host-code.html)
@@ -40,7 +45,3 @@ This example implements a high performance matrix multiplication of two input ma
 
 [UG1021: SDAccel Environment Tutorial](https://www.xilinx.com/support/documentation/sw_manuals/xilinx2017_1/ug1021-sdaccel-intro-tutorial.pdf)
 
-<br>
-
-## Get support and troubleshoot issues
-The [AWS F1 SDAccel Development forum](https://forums.aws.amazon.com/forum.jspa?forumID=257) is the place to look for answers, share knowledge and get support. Make sure to subscribe to the forum by clicking the "Watch Forum" link in the "Available Actions" section.
