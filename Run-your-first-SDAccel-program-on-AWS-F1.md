@@ -224,7 +224,7 @@ After completion of Hardware Emulation run, you can find and inspect various rep
 
 It generally takes few hours to complete the hardware build.   
  
-At the end of this process, the host executable (```TEST_RTL_KERNEL.exe```) and FPGA binary (```binary_container_1.xclbin ```) are generated in the ```SDAccel/examples/xilinx/getting_started/rtl_kernel/rtl_vadd/Test_dir/TEST_RTL_KERNEL/System``` directory.  
+At the end of this process, the host executable (```TEST_RTL_KERNEL.exe```) and FPGA binary (```binary_container_1.xclbin ```) are generated in the ```Test_dir/TEST_RTL_KERNEL/System``` directory.  
    
 - Exit the SDAccel GUI.
 
