@@ -236,10 +236,10 @@ In order to execute the application on F1, an Amazon FPGA Image (AFI) must first
 ```
   $ SDACCEL_DIR/tools/create_sdaccel_afi.sh \
          -xclbin=binary_container_1.xclbin \
-         -o=binary_container_1.awsxclbin \
+         -o=binary_container_1 \
          -s3_bucket=<bucket-name> \
          -s3_dcp_key=<dcp-folder-name> \
-         -s3_log=<logs-folder-name>
+         -s3_logs_key=<logs-folder-name>
 ```  
 
 The above step generates an *.awsxclbin file and an *_afi_id.txt file containing the ID of your AFI. The AFI ID can be used to check the status of the AFI generation process.  
