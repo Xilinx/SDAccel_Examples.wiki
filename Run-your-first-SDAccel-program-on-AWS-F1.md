@@ -224,7 +224,7 @@ After completion of Hardware Emulation run, you can find and inspect various rep
 
 It generally takes few hours to complete the hardware build.   
  
-At the end of this process, the host executable (```TEST_RTL_KERNEL.exe```) and FPGA binary (```binary_container_1.xclbin ```) are generated in the **System** directory.  
+At the end of this process, the host executable (```TEST_RTL_KERNEL.exe```) and FPGA binary (```binary_container_1.xclbin ```) are generated in the ```SDAccel/examples/xilinx/getting_started/rtl_kernel/rtl_vadd/Test_dir/TEST_RTL_KERNEL/System``` directory.  
    
 - Exit the SDAccel GUI.
 
@@ -234,6 +234,7 @@ In order to execute the application on F1, an Amazon FPGA Image (AFI) must first
 - Using your S3 bucket, S3 dcp folder and S3 log folder information, execute the following command:
 
 ```
+  $ cd ./Test_dir/TEST_RTL_KERNEL/System
   $ SDACCEL_DIR/tools/create_sdaccel_afi.sh \
          -xclbin=binary_container_1.xclbin \
          -o=binary_container_1 \
