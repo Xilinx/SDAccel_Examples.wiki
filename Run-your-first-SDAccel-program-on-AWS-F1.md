@@ -177,7 +177,7 @@ On the left side of the SDAccel GUI you will see the **Project Explorer** pane.
 
 - Select **General** -> **Filesystem** and then click on **Next**.  
 - Browse to the source file directory of the current example, **rtl_vadd/src**
-- Select the files **host.cpp** , **xcl.c**, **xcl.h** and **rtl_vadd.xo** as shown below.
+- Select the files **host.cpp** , **xcl2.cpp**, **xcl2.h** and **rtl_vadd.xo** as shown below.
 
 ![](assets/img6.jpg)
 
@@ -235,8 +235,8 @@ In order to execute the application on F1, an Amazon FPGA Image (AFI) must first
 
 ```
   $ SDACCEL_DIR/tools/create_sdaccel_afi.sh \
-         -xclbin=binary_container.xclbin \
-         -o=binary_container.awsxclbin \
+         -xclbin=binary_container_1.xclbin \
+         -o=binary_container_1.awsxclbin \
          -s3_bucket=<bucket-name> \
          -s3_dcp_key=<dcp-folder-name> \
          -s3_log=<logs-folder-name>
