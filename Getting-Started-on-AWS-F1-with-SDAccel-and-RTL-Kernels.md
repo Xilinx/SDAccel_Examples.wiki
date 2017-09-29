@@ -7,8 +7,6 @@ This step will show you how to:
 - Configure and test your SDAccel environment on AWS F1
 
 You will need the following:
-- A Xilinx account - create one [here](https://www.xilinx.com/registration/create-account.html)
-- A Github account - create one [here](https://github.com/join)
 - An Amazon Web Services (AWS) account - create one [here](https://aws.amazon.com/)
 
 [**FOLLOW THE INSTRUCTIONS**](Setup-and-testing-your-environment-on-AWS-F1)
@@ -54,6 +52,7 @@ This optional step will show you how to:
 - Upload and execute it on AWS F1
 
 You will need the following:
+- A Xilinx account - create one [here](https://www.xilinx.com/registration/create-account.html)
 - A Linux computer running either:
   - Red Hat Enterprise Workstation/Server 7.2 and 7.3 (64-bit)
   - Red Hat Enterprise Workstation 6.7 and 6.8 (64-bit)
