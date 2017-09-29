@@ -98,7 +98,7 @@ This XML file can be created manually or with the RTL Kernel Wizard. In this exa
 The example comes with the ```./scripts/package_kernel.tcl``` script which takes the existing RTL design and packages it as a Vivado IP. The script places it in an IP directory called  ```./packaged_kernel_${suffix}``` where  “suffix” is specified as an user argument.    
 
 ## Running the package_xo command to generate the XO file
-- Run the following commands to package the RTL and create the XO file:   
+- In the ```SDAccel/examples/xilinx/getting_started/rtl_kernel/rtl_vadd directory```, run the following commands to package the RTL and create the XO file:   
 
 ```
   $ vivado -mode tcl  
