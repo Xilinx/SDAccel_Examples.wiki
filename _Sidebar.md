@@ -4,4 +4,4 @@
 
 **Tutorials**
 * AWS F1
-  * [HW debug](HW-debug-flow-with-SDAccel-on-AWS-F1) (*coming soon*)
+  * [HW debug flow](HW-debug-flow-with-SDAccel-on-AWS-F1)
