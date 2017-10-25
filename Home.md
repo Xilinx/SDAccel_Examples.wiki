@@ -9,4 +9,4 @@ Welcome to the Xilinx SDAccel wiki! You can find topics in the sidebar on the ri
 
 **Tutorials**
 * AWS F1
-  * [HW debug](HW-debug-flow-with-SDAccel-on-AWS-F1) (*coming soon*)
+  * [HW debug](HW-debug-flow-with-SDAccel-on-AWS-F1)
