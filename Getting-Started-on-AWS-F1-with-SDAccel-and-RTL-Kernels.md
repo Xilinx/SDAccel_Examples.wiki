@@ -14,7 +14,8 @@ A number of preparation steps are required before being to connect to an F1 inst
 ## 1. Create, configure and test an AWS F1 instance
 This step will show you how to:
 - Launch and configure an AWS F1 instance
-- Run a simple example to test the SDAccel environment
+- Connect to the instance and run a simple test
+- Close the session
 
 [**FOLLOW THE INSTRUCTIONS**](Create,-configure-and-test-an-AWS-F1-instance)
 
