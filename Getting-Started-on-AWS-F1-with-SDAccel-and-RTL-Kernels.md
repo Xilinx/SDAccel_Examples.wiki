@@ -1,7 +1,7 @@
 This getting started guide is intended for hardware designers looking to create SDAccel applications on AWS F1 leveraging new or existing RTL code.
 
 ## Prerequisites
-A number of preparation steps are required before being to connect to an F1 instance. This guide will show you how to:
+A number of preparation steps are required before being able to connect to an F1 instance. This module will show you how to:
 - Create an AWS account
 - Create an S3 bucket
 - Preparate your private connection keys
@@ -12,7 +12,7 @@ A number of preparation steps are required before being to connect to an F1 inst
 <br>
 
 ## 1. Create, configure and test an AWS F1 instance
-This step will show you how to:
+This module will show you how to:
 - Launch and configure an AWS F1 instance
 - Connect to the instance and run a simple test
 - Close the session
@@ -22,7 +22,7 @@ This step will show you how to:
 <br>
 
 ## 2. Run your first SDAccel program on AWS F1
-This step will show you how to:
+This module will show you how to:
 - Package an existing RTL design as an SDAccel acceleration kernel
 - Compile, execute and profile a simple example accelerated with the RTL kernel
 
@@ -31,7 +31,7 @@ This step will show you how to:
 <br>
 
 ## 3. Develop your SDAccel knowledge
-This step will take you through an introductory online training course covering:
+This module will take you through an introductory online training course covering:
 - Introduction to AWS F1 and the SDAccel Development Environment
 - AWS F1 hardware specifications and requirements
 - Packaging existing RTL IP for AWS F1
@@ -42,7 +42,7 @@ This step will take you through an introductory online training course covering:
 <br>
 
 ## 4. Practice and experiment
-This step will show you how to:
+This module will show you how to:
 - Run additional labs and examples on F1
 - Learn more about SDAccel
 - Get support and troubleshoot issues
@@ -54,7 +54,7 @@ This step will show you how to:
 ## 5. Install and run SDAccel on your own machine
 The AWS F1 instances loaded with the FPGA developer AMI provide all the necessary tools to develop, compile, execute and debug your application in the Amazon cloud. Optionally, it is also possible to develop and compile your application on your own machine and upload it to AWS for execution and debug in the cloud.
 
-This optional step will show you how to:
+This optional module will show you how to:
 - Install and license SDAccel locally on your machine
 - Compile a simple example locally
 - Upload and execute it on AWS F1
