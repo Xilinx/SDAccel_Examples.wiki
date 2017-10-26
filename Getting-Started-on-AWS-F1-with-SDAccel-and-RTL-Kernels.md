@@ -17,7 +17,7 @@ This step will show you how to:
 - Download SDAccel examples from Github
 - Configure and test your SDAccel environment on AWS F1
 
-[**FOLLOW THE INSTRUCTIONS**]Creating,-configuring-and-testing-an-AWS-F1-instance)
+[**FOLLOW THE INSTRUCTIONS**](Creating,-configuring-and-testing-an-AWS-F1-instance)
 
 <br>
 
