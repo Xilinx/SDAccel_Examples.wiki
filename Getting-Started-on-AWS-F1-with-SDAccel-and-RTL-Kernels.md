@@ -16,7 +16,7 @@ This step will show you how to:
 - Launch and configure an AWS F1 instance
 - Run a simple example to test the SDAccel environment
 
-[**FOLLOW THE INSTRUCTIONS**](Creating,-configuring-and-testing-an-AWS-F1-instance)
+[**FOLLOW THE INSTRUCTIONS**](Create,-configure-and-test-an-AWS-F1-instance)
 
 <br>
 
