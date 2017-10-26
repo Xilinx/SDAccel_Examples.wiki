@@ -11,13 +11,13 @@ A number of preparation steps are required before being to connect to an F1 inst
 
 <br>
 
-## 1. Setup and test your environment on AWS F1
+## 1. Create, configure and test an AWS F1 instance
 This step will show you how to:
 - Start an AWS F1 instance
 - Download SDAccel examples from Github
 - Configure and test your SDAccel environment on AWS F1
 
-[**FOLLOW THE INSTRUCTIONS**](Setup-and-testing-your-environment-on-AWS-F1)
+[**FOLLOW THE INSTRUCTIONS**]Creating,-configuring-and-testing-an-AWS-F1-instance)
 
 <br>
 
