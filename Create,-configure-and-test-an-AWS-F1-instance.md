@@ -1,10 +1,10 @@
 This module will you through the following steps:
 
-1. [Creating an EC2 instance from the AWS Console](Creating,-configuring-and-testing-an-AWS-F1-instance#1-creating-an-ec2-f1-instance-from-the-aws-console)
-2. [Configuring the instance for working with SDAccel](Creating,-configuring-and-testing-an-AWS-F1-instance#2-configuring-the-instance-for-working-with-sdaccel)
-3. [Connecting to the instance with a Remote Desktop application](Creating,-configuring-and-testing-an-AWS-F1-instance#3-connecting-to-the-instance-with-a-remote-desktop-client) 
-4. [Running the SDAccel 'Hello World' example on AWS F1](Creating,-configuring-and-testing-an-AWS-F1-instance#4-running-the-sdaccel-hello-world-example-on-aws-f1)
-5. [Closing the session](Creating,-configuring-and-testing-an-AWS-F1-instance#5-closing-the-session)
+1. [Creating an EC2 instance from the AWS Console](Create,-configure-and-test-an-AWS-F1-instance#1-creating-an-ec2-f1-instance-from-the-aws-console)
+2. [Configuring the instance for working with SDAccel](Create,-configure-and-test-an-AWS-F1-instance#2-configuring-the-instance-for-working-with-sdaccel)
+3. [Connecting to the instance with a Remote Desktop application](Create,-configure-and-test-an-AWS-F1-instance#3-connecting-to-the-instance-with-a-remote-desktop-client) 
+4. [Running the SDAccel 'Hello World' example on AWS F1](Create,-configure-and-test-an-AWS-F1-instance#4-running-the-sdaccel-hello-world-example-on-aws-f1)
+5. [Closing the session](Create,-configure-and-test-an-AWS-F1-instance#5-closing-the-session)
 
 **Important:** You should only start this module after successfully completing the [**prerequisites**](Prerequisites-for-working-with-SDAccel-on-AWS-F1) section of this 'Getting Started' guide.
 
