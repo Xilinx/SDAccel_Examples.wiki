@@ -1,17 +1,17 @@
-# Overview
 This tutorial explains the procedure to package an RTL design as an SDAccel kernel and then use this RTL kernel to accelerate a host application. The tutorial uses the [**vadd_kernel**](https://github.com/Xilinx/SDAccel_Examples/tree/master/getting_started/rtl_kernel/rtl_vadd) example from the SDAccel Github examples repository.  
 
-The following steps will be covered:  
+The following steps are covered:  
 1. Writing an RTL design adhering to the SDAccel kernel interface requirements
 1. Packaging the RTL design as an SDAccel kernel (XO file)  
 1. Compiling the host application and the FPGA binary containing the RTL kernel
 1. Creating the Amazon FPGA Image
 1. Executing the host application with the Amazon FPGA image
 
-## Note
-This tutorial doesn't presently use the SDAccel **RTL Kernel Wizard**. The SDAccel RTL Kernel Wizard is a new feature which assists users through the process of packaging RTL designs as SDAccel kernels. The RTL Kernel Wizard generates the required XML file, an example project design and a set of scripts to build that example design into an XO file. For more details on how to use the RTL Kernel Wizard, you can watch this [online video](https://www.youtube.com/watch?v=IZQ1A2lPXZk)
+> Note: This tutorial doesn't presently use the SDAccel **RTL Kernel Wizard**. The SDAccel RTL Kernel Wizard is a new feature which assists users through the process of packaging RTL designs as SDAccel kernels. The RTL Kernel Wizard generates the required XML file, an example project design and a set of scripts to build that example design into an XO file. For more details on how to use the RTL Kernel Wizard, you can watch this [online video](https://www.youtube.com/watch?v=IZQ1A2lPXZk)
 
-## Example overview
+<br>
+
+## Example Overview 
 This example is a simple vector-add design. The host application writes two vectors A and B of arbitrary length to the FPGA kernel which in turn sums the two vectors together to produce an output vector C. The host application then reads back the result.
 
 ### Overview of the hardware kernel
