@@ -1,3 +1,7 @@
+You will need to complete all the steps outlined in this guide before making your first connection to an AWS F1 instance.
+
+<br>
+
 ## 1. Create an AWS account
 If you do not already have an Amazon Web Services (AWS) account, create one here: [https://aws.amazon.com/](https://aws.amazon.com)
 
