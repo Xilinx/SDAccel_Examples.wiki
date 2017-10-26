@@ -1,13 +1,21 @@
 This getting started guide is intended for hardware designers looking to create SDAccel applications on AWS F1 leveraging new or existing RTL code.
 
+## Prerequisites
+A number of preparation steps are required before being to connect to an F1 instance. This guide will show you how to:
+- Create an AWS account
+- Create an S3 bucket
+- Preparate your private connection keys
+- Request access to AWS F1 instances
+
+[**FOLLOW THE INSTRUCTIONS**](Prerequisites-for-working-with-SDAccel-on-AWS-F1)
+
+<br>
+
 ## 1. Setup and test your environment on AWS F1
 This step will show you how to:
 - Start an AWS F1 instance
 - Download SDAccel examples from Github
 - Configure and test your SDAccel environment on AWS F1
-
-You will need the following:
-- An Amazon Web Services (AWS) account - create one [here](https://aws.amazon.com/)
 
 [**FOLLOW THE INSTRUCTIONS**](Setup-and-testing-your-environment-on-AWS-F1)
 
