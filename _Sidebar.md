@@ -5,4 +5,5 @@
 
 **Tutorials**
 * AWS F1
+  * [Smith-Waterman OpenCL example](Smith-Waterman-tutorial-for-AWS-F1)
   * [HW debug flow](HW-debug-flow-with-SDAccel-on-AWS-F1)
