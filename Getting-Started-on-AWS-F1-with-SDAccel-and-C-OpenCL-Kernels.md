@@ -34,8 +34,8 @@ This module will show you how to:
 This module will take you through an introductory online training course covering:
 - Introduction to AWS F1 and the SDAccel Development Environment
 - AWS F1 hardware specifications and requirements
-- Packaging existing RTL IP for AWS F1
-- Running a host-side application with an RTL kernel
+- Fundamental Concepts of Application Host Code
+- OpenCL Memory Architecture
 
 [**FOLLOW THE INSTRUCTIONS**](Develop-your-knowledge-on-the-SDAccel-C-OpenCL-flow)
 
