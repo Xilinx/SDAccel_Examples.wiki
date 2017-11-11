@@ -41,7 +41,7 @@ This module will take you through an introductory online training course coverin
 
 <br>
 
-## 4. Practice and experiment
+## 4. Practice and experiment with C/OpenCL kernels
 This module will show you how to:
 - Run additional labs and examples on F1
 - Learn more about SDAccel
