@@ -1,4 +1,4 @@
-Apply and practice what you've learned in the earlier steps of this guide by running more hands-on examples, familiarize yourself with the online SDAccel document and make your way to the AWS forum to search knowledge and find answers.
+Apply and practice what you've learned in the earlier steps of this guide by running more hands-on examples, familiarize yourself with online SDAccel resources and make your way to the AWS forum to search knowledge and find answers.
 
 ## Experiment with other examples
 
