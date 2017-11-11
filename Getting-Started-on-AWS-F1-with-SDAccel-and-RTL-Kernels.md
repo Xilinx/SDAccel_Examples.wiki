@@ -30,7 +30,7 @@ This module will show you how to:
 
 <br>
 
-## 3. Develop your SDAccel knowledge
+## 3. Develop your knowledge on the SDAccel RTL flow
 This module will take you through an introductory online training course covering:
 - Introduction to AWS F1 and the SDAccel Development Environment
 - AWS F1 hardware specifications and requirements
