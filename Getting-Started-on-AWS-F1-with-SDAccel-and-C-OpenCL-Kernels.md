@@ -31,7 +31,7 @@ This module will show you how to:
 <br>
 
 ## 3. Learn more about AWS F1 and the SDAccel C/OpenCL flow
-This module will watch online videos covering:
+This module provides online training videos on the following topics:
 - Introduction to AWS F1 and the SDAccel Development Environment
 - AWS F1 hardware specifications and requirements
 - Fundamental Concepts of Application Host Code
