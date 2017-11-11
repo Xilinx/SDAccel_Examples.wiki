@@ -139,7 +139,8 @@ After you have completed this step, you are ready to connect to the instance usi
 mstsc.exe
 ```
 
-* In the RDP client, put the Public IP address of the EC2 instance (usually in the 'Computer' pull down of the client)
+* In the RDP client, enter the Public IP address of the EC2 instance
+* In the Options menu of the RDP client, make sure that the color depth is set to less than 32 bit
 * Click 'Connect'
 * This should bring up a message about connection certificates. Click 'Yes' to proceed.
 * The Remote Desktop Connection window opens with a login prompt. Log in with the following credentials
