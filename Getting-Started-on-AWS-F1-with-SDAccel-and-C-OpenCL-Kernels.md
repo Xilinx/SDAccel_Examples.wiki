@@ -26,7 +26,7 @@ This module will show you how to:
 - Create and configure a new SDAccel project
 - Compile, profile and accelerate a Smith-Waterman search algorithm
 
-[**FOLLOW THE INSTRUCTIONS**](Smith-Waterman-tutorial-for-AWS-F1)
+[**FOLLOW THE INSTRUCTIONS**](Running-the-Smith-Waterman-OpenCL-Example-on-F1)
 
 <br>
 
