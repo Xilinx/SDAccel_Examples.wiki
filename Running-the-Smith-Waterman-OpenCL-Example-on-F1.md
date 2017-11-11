@@ -104,7 +104,7 @@ This step covers running Hardware Emulation feature as well as looking at the ba
 * Open the **Application Timeline** report. This report shows the estimated time it takes for the host and kernel to complete the task and provides finer grained information on where bottlenecks can be. In this example, it is iterated twice and this timeline shows the kernel is run twice. Adding a marker, zooming, and expanding signals can help in identifying bottlenecks.
 * Open the **HLS Report**. This report provides detailed information provided by Vivado HLS on the kernel transformation and synthesis. The tabs at the bottom provide more information on where most of the time is spent in the kernel and other performance related data. Some performance data may include latency and clock period.
 
-## Running Hardware Execution on the F1 FPGA
+## Building to Execute on F1
 
 * To run hardware execution, go to **SDx Project Settings** and set **Active build configuration** to **System**.
 * Click the **Build** icon to initiate the hardware build process. 
@@ -141,6 +141,9 @@ aws ec2 describe-fpga-images --fpga-image-ids <AFI ID>
 ...
 ```
 * Wait until the AFI becomes available before proceeding to execute the application on the F1 instance.
+
+## Executing the Application on F1
+
 * Execute the following commands in the instance terminal:
 ```
 cd ..
