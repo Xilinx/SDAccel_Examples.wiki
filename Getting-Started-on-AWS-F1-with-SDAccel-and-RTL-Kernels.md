@@ -37,7 +37,7 @@ This module will take you through an introductory online training course coverin
 - Packaging existing RTL IP for AWS F1
 - Running a host-side application with an RTL kernel
 
-[**FOLLOW THE INSTRUCTIONS**](Develop-your-SDAccel-knowledge)
+[**FOLLOW THE INSTRUCTIONS**](Develop-your-knowledge-on-the-SDAccel-RTL-flow)
 
 <br>
 
