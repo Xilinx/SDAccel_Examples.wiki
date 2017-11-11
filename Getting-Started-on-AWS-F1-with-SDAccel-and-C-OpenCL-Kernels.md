@@ -1,4 +1,4 @@
-This getting started guide is intended for hardware designers looking to create SDAccel applications on AWS F1 leveraging new or existing RTL code.
+This getting started guide is intended for developers looking to create SDAccel applications on AWS F1 using acceleration kernels created from C/C++ or OpenCL functions.
 
 ## Prerequisites
 A number of preparation steps are required before being able to connect to an F1 instance. This module will show you how to:
@@ -24,9 +24,9 @@ This module will show you how to:
 ## 2. Run your first SDAccel program on AWS F1
 This module will show you how to:
 - Create and configure a new SDAccel project
-- Compile, execute and profile a simple accelerated example with a C kernel
+- Compile, profile and accelerate a Smith-Waterman search algorithm
 
-[**FOLLOW THE INSTRUCTIONS**](Run-your-first-SDAccel-program-on-AWS-F1)
+[**FOLLOW THE INSTRUCTIONS**](Smith-Waterman-tutorial-for-AWS-F1)
 
 <br>
 
