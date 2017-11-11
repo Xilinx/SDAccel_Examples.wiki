@@ -2,26 +2,29 @@ Apply and practice what you've learned in the earlier steps of this guide by run
 
 ## Experiment with other examples
 
-Running and experimenting with these three examples of the RTL kernels will help you further familiarize yourself with the RTL kernel flow
+Running and experimenting with these three examples of the C/OPenCL kernels will help you further familiarize yourself with good coding practices and kernel optimization techniques.
 
-#### Vector Addition with 2 clocks
-This example shows vector addition performed by an RTL kernel with 2 clocks and the use of the ```--kernel_frequency``` XOCC option.
+### Loop Pipelining
+This example demonstrates how loop pipelining can be used to improve the performance of a kernel.
 
-[Download and run this example](https://github.com/Xilinx/SDAccel_Examples/tree/925491d13b179f5ea305cd66cab1a4b8c3d36c5c/getting_started/rtl_kernel/rtl_vadd_2clks) from the SDAccel Github repository
+[Download and run this example](https://github.com/Xilinx/SDAccel_Examples/tree/51416734fd694773a2ab4991f027e5c78e09c9a8/getting_started/kernel_opt/loop_pipeline_ocl)
+
+### Perfect Loops
+This nearest neighbor example demonstrates how to achieve better performance using perfect loops.
+
+[Download and run this example](https://github.com/Xilinx/SDAccel_Examples/tree/51416734fd694773a2ab4991f027e5c78e09c9a8/getting_started/kernel_opt/loop_perfect_ocl)
+
+### Loop Fusion
+This example demonstrates how to fuse two loops into one to improve the performance of an OpenCL kernel.
+
+[Download and run this example](https://github.com/Xilinx/SDAccel_Examples/tree/51416734fd694773a2ab4991f027e5c78e09c9a8/getting_started/kernel_opt/loop_fusion_ocl)
 
 <br>
 
-#### Vector Addition with 2 kernels
-This example shows how create an accelerated design using more than one RTL Kernel. In this example Vector Addition is performed with 2 kernels. Both Kernel_0 and Kernel_1 perform vector addition. The Kernel_1 reads the output from Kernel_0 as one of two inputs.
+#### Additional Examples
+The Xilinx Github repository contains more than 80 examples that will help you learn. Browse the repository to find more examples of interest, starting with more coding and optimization examples. 
 
-[Download and run this example](https://github.com/Xilinx/SDAccel_Examples/tree/925491d13b179f5ea305cd66cab1a4b8c3d36c5c/getting_started/rtl_kernel/rtl_vadd_2kernels) from the SDAccel Github repository
-
-<br>
-
-#### High Performance Matrix Multiply with precompiled XO file and advanced Vivado implementation options
-This example implements a high performance matrix multiplication of two input matrices (A*B=C). The matrix multiplication kernel operates on matrices of type int16 and produces int16 results. Internally, the kernel has a systolic array of 2048 DSP units and is attached to two DDR banks. The DSP array runs at 400 MHz whereas the logic around the array runs at 300 MHz.
-
-[Download and run this example](https://github.com/Xilinx/SDAccel_Examples/tree/925491d13b179f5ea305cd66cab1a4b8c3d36c5c/acceleration/gemm) from the SDAccel Github repository
+[Browse other OpenCL kernel coding and optimization examples](https://github.com/Xilinx/SDAccel_Examples/tree/51416734fd694773a2ab4991f027e5c78e09c9a8/getting_started/kernel_opt)
 
 <br>
 
