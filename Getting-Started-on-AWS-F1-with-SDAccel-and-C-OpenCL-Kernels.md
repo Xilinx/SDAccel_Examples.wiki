@@ -47,7 +47,7 @@ This module will show you how to:
 - Learn more about SDAccel
 - Get support and troubleshoot issues
 
-[**FOLLOW THE INSTRUCTIONS**](Practice-and-Experiment)
+[**FOLLOW THE INSTRUCTIONS**](Practice-and-Experiment-with-C/OpenCL-Kernels)
 
 <br>
 
