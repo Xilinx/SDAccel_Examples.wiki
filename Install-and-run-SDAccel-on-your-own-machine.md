@@ -2,7 +2,7 @@ The SDAccel flow for F1 supports the following development models:
 - Cloud based development on AWS EC2 cloud instances
 - On-premise development on your own local workstations
 
-In both cases, the final binaries are deployed on an AWS F1 instance and the [FPGA Developer AMI on AWS Marketplace](https://aws.amazon.com/marketplace/pp/B06VVYBLZZ) is required for running on F1
+In both cases, the final binaries are deployed on an AWS F1 instance loaded with the **FPGA Developer AMI**.
 
 This guide provides step-by-step instructions for getting started with the on-premise flow and covers the following:
 1. Installing and licensing SDAccel in your own environment
