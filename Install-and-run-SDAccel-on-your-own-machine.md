@@ -10,7 +10,7 @@ This guide provides step-by-step instructions for getting started with the on-pr
 1. Executing your application on F1
 
 ## Prerequisites
-Before going through the steps described in this document, the user should have completed at least once the steps described in the [AWS SDAccel README][1] in the cloud.  After completing the README steps, you will be familiar with the developer environment and will be ready to setup your own environment. 
+Before going through the steps described in this document, the user should have completed the tutorial on how to [Create, configure and test an AWS F1 instance](Create,-configure-and-test-an-AWS-F1-instance).  It is important to be familiarized with the cloud-based development environment before setting-up SDAccel in your own environment. 
 
 ## Requirements
 The supported Operating Systems for SDaccel On-premise development are:
