@@ -21,7 +21,7 @@ This example demonstrates how to fuse two loops into one to improve the performa
 
 <br>
 
-#### Additional Examples
+### Additional Examples
 The Xilinx Github repository contains more than 80 examples that will help you learn. Browse the repository to find more examples of interest, starting with more coding and optimization examples. 
 
 [Browse other OpenCL kernel coding and optimization examples](https://github.com/Xilinx/SDAccel_Examples/tree/51416734fd694773a2ab4991f027e5c78e09c9a8/getting_started/kernel_opt)
