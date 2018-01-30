@@ -235,7 +235,7 @@ The AFI creation process started in the background is not instantaneous. You nee
 * Note the values of the AFI IDs by opening the <timestamp>_afi_id.txt  file
 
 ```
-cat *.afi_id.txt 
+cat *afi_id.txt
 ```
 
 * Use the describe-fpga-images API to check the status AFI generation process
