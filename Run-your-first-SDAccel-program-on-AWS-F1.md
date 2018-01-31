@@ -236,7 +236,7 @@ In order to execute the application on F1, an Amazon FPGA Image (AFI) must first
 
 ```
   $ cd ./Test_dir/TEST_RTL_KERNEL/System
-  $ SDACCEL_DIR/tools/create_sdaccel_afi.sh \
+  $ $SDACCEL_DIR/tools/create_sdaccel_afi.sh \
          -xclbin=binary_container_1.xclbin \
          -o=binary_container_1 \
          -s3_bucket=<bucket-name> \
