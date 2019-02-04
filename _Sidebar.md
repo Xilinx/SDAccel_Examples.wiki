@@ -1,9 +1,9 @@
-**Getting Started**
-* AWS F1
-  * [C/OpenCL Kernels](Getting-Started-on-AWS-F1-with-SDAccel-and-C-OpenCL-Kernels)
-  * [RTL Kernels](Getting-Started-on-AWS-F1-with-SDAccel-and-RTL-Kernels)
+The latest versions of the AWS Getting Started guides can be found here:
 
-**Tutorials**
-* AWS F1
-  * [Smith-Waterman OpenCL example](Running-the-Smith-Waterman-OpenCL-Example-on-F1)
-  * [HW debug flow](Debugging-SDAccel-RTL-Kernels)
+**Getting Started on AWS F1 with SDAccel**
+
+* RTL Kernels \
+https://github.com/Xilinx/SDAccel-Tutorials/blob/master/docs/aws-getting-started/RTL/README.md
+
+* C/C++ Kernels \
+https://github.com/Xilinx/SDAccel-Tutorials/blob/master/docs/aws-getting-started/CPP/README.md
